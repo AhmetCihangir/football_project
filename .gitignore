@@ -1,0 +1,16 @@
+.venv
+
+dataset/player_injuries
+dataset/player_latest_market_value
+dataset/player_market_value
+dataset/player_performances
+dataset/player_national_performances
+dataset/player_profiles
+dataset/player_teammates_played_with
+dataset/team_children
+dataset/team_competitions_seasons
+dataset/team_details
+dataset/transfer_history
+dataset/all_goals_0-10.csv
+
+ronaldo_goals_selenium.csv
