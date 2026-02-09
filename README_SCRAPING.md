@@ -23,7 +23,7 @@ https://www.transfermarkt.com/cristiano-ronaldo/alletore/spieler/8198
 pip install selenium webdriver-manager
 
 # Run the scraper
-python3 analysis_selenium.py
+python analysis_selenium.py
 ```
 
 **Pros**: Fully automated, handles JavaScript  
@@ -40,7 +40,7 @@ python3 analysis_selenium.py
    - Save as `transfermarkt_saved.html`
 4. **Process the saved file**:
 ```bash
-python3 process_manual_data.py --html transfermarkt_saved.html
+python process_manual_data.py --html transfermarkt_saved.html
 ```
 
 **Output**: `ronaldo_goals_processed.csv`

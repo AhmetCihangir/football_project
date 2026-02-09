@@ -26,8 +26,8 @@ def click_accept_button(driver, indx):
     try:
         # 670 460
         if indx == 0:
-            actions.move_by_offset(670, 340).click().perform()
-        print("Clicked Accept button")  
+            actions.move_by_offset(750, 360).click().perform()
+            print("Clicked Accept button")  
     except Exception as e:
         print(f"Could not click Accept button: {e}")
 
@@ -38,7 +38,7 @@ def scrape_transfermarkt_goals_selenium(indx, driver=None):
     try:
         # Wait for page to load
         print("Waiting for page to load completely...")
-        time.sleep(5)
+        time.sleep(3)
         
         # Click Accept
         click_accept_button(driver, indx)
@@ -221,7 +221,7 @@ def main():
 
     players = pd.read_csv("dataset/intended_players.csv")
     times = 1
-    batch_size = 10
+    batch_size = 500
 
     all_goals_df = []
 
